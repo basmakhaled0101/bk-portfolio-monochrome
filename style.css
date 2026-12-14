@@ -293,3 +293,34 @@
     display:none !important;
   }
 }
+
+/* Restore charcoal and keep the All Work category cards fully monochrome */
+:root{--bg:#111}
+.category-card,
+.category-card:nth-child(odd),
+.category-card:nth-child(even){
+  background:linear-gradient(135deg,#292929 0%,#202020 58%,#181818 100%);
+  border-color:#ffffff18;
+}
+.category-card:nth-child(2),
+.category-card:nth-child(3),
+.category-card:nth-child(4),
+.category-card:nth-child(5),
+.category-card:nth-child(6){
+  background:linear-gradient(135deg,#292929 0%,#202020 58%,#181818 100%);
+}
+.category-card::before,
+.category-card:nth-child(2)::before,
+.category-card:nth-child(3)::before,
+.category-card:nth-child(4)::before,
+.category-card:nth-child(5)::before,
+.category-card:nth-child(6)::before{
+  background:linear-gradient(135deg,#d2d2d2 0%,#858585 52%,#454545 100%);
+}
+.category-card::after{
+  background:radial-gradient(ellipse,rgba(255,255,255,.10),transparent 68%);
+}
+.category-card:hover,
+.category-card:nth-child(even):hover{
+  border-color:#d0d0d066;
+}
